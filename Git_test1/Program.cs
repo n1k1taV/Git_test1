@@ -4,11 +4,13 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
             int a = 5;
             Console.WriteLine(a);
             int b = 7;
             Console.WriteLine(b);
+
+            int c = 8;
+            Console.WriteLine(c);
         }
     }
 }
